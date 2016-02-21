@@ -7,4 +7,5 @@ Configuration and class API are similar to Laravel.
 
 ### Unsupported Features
 - Query Builder
+- ORM
 - Events
