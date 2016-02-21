@@ -1,4 +1,4 @@
-Configuration and class API is similar to Laravel.
+Configuration and class API are similar to Laravel.
 
 ```php
 <?php
